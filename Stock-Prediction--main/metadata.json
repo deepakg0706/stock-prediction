@@ -1,0 +1,6 @@
+{
+  "name": "News Sentiment & Random Forest Stock Predictor",
+  "description": "Predict stock trends and financial movements by integrating historical indicators (MA, RSI, MACD, Bollinger) with news sentiment using Random Forests and NLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
